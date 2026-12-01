@@ -1,0 +1,129 @@
+body {
+	font-family: Lexend;
+	font-weight: 300;
+	margin: 20px;
+	background-color: #FBCEB1;
+}
+
+h1 {
+	font-size: 20px;
+}
+
+h2 {
+	font-size: 18px;
+}
+
+h3 {
+	font-size: 16px;
+}
+
+p {
+	font-size: 14px;
+	text-align: justify;
+}
+
+ul {
+	font-size: 14px;
+	li {
+		padding: 2px;
+		list-style-position: inside;
+	}
+}
+
+a {
+	font-size: 14px;
+	transition: all 0.5s ease;
+	&:hover {
+		font-size: 20px;
+		font-weight: bolder;
+	}
+}
+
+table {
+	background-color: firebrick;
+	font-size: 14px;
+	border-color: firebrick;
+	border-style: outset;
+	text-align: justify;
+	tr {
+		td {
+			border-style: inset;
+			border-color: firebrick;
+			background-color: lightcoral;
+			padding: 5px;
+			ul {
+				list-style-position: inside;
+				margin-left: -25px;
+			}
+		}
+		th {
+			border-style: inset;
+			border-color: firebrick;
+			background-color: lightcoral;
+			text-align: center;
+			padding: 5px;
+		}
+	}
+}
+
+header {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	img {
+		width: 40%;
+	}
+}
+
+article {
+	overflow: hidden;
+	width: 100%;
+	display: flex;
+	margin: 0 auto;
+}
+
+.spec {
+	flex: 1;
+	background-color: black;
+}
+
+.angel {
+	flex: 2;
+	background-color: darkred;
+}
+
+.fets-historics {
+	list-style-image: url('../imatges/bullets1.png');
+}
+
+.organismes {
+	list-style-image: url('../imatges/bullets2.png');
+}
+
+.sancions {
+	list-style-image: url('../imatges/bullets3.png');
+}
+
+.aquestatemporada {
+	list-style-image: url('../imatges/bullets4.png');
+}
+
+.desapareguts {
+	list-style-image: url('../imatges/bullets5.png');
+}
+
+.flr {
+	/* curt de "FloatRight" que es la meva manera de dir TextALesquerra */
+	float: right;
+	margin-left: 10px;
+	width: 30%;
+	border: medium;
+}
+
+.fll {
+	/* curt de "FloatLeft" que es la meva manera de dir TextALadreta */
+	float: left;
+	margin-right: 10px;
+	width: 30%;
+	border: medium;
+}
